@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Изготовление и монтаж окон REHAU, дверей и панорамного остекления в Севастополе и по Крыму. Рассчитайте стоимость и выберите время замера.">
+  <title>PRO.ОкнаСевКрым — окна REHAU и двери в Севастополе</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="wrap top-inner">
+        <a href="#contacts"><i data-icon="pin"></i> Севастополь, ул. Шабалина, 10А, оф. 7</a>
+        <span class="hours"><i data-icon="clock"></i> Пн–Пт 10:00–17:00</span>
+        <div class="top-right">
+          <div class="socials" aria-label="Мессенджеры">
+            <a href="https://vk.ru/okna.reh.crimea" target="_blank" rel="noopener" aria-label="ВКонтакте"><i data-icon="vk"></i></a>
+            <a href="https://t.me/+79787889450" target="_blank" rel="noopener" aria-label="Telegram"><i data-icon="send"></i></a>
+            <a href="https://wa.me/79787889450" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-icon="whatsapp"></i></a>
+          </div>
+          <a class="header-phone" href="tel:+79787889450"><i data-icon="phone"></i> +7 (978) 788-94-50</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap nav-row">
+      <a class="brand" href="#top" aria-label="PRO.ОкнаСевКрым, главная">
+        <img src="assets/mark.svg" width="40" height="40" alt="">
+        <span><b>PRO<span>.</span>ОкнаСевКрым</b><small>Оконные решения для Крыма</small></span>
+      </a>
+      <button class="menu-button icon-button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav"><i data-icon="menu"></i></button>
+      <nav class="nav" id="primary-nav" aria-label="Главное меню">
+        <details class="catalog-menu">
+          <summary>Каталог <i data-icon="chevron"></i></summary>
+          <div class="dropdown">
+            <a href="#catalog">Все категории</a>
+            <button type="button" data-category="0">Пластиковые окна REHAU</button>
+            <button type="button" data-category="1">Алюминиевые окна</button>
+            <button type="button" data-category="2">Входные двери</button>
+            <button type="button" data-category="3">Межкомнатные двери</button>
+            <button type="button" data-category="4">Остекление домов и террас</button>
+            <button type="button" data-category="5">Остекление балконов</button>
+            <button type="button" data-category="6">Комплектующие и фурнитура</button>
+          </div>
+        </details>
+        <a href="#deals">Акции</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#works">Наши работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="btn red header-cta" type="button" data-book><i data-icon="calendar"></i> Онлайн-запись на замер</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="partner"><span>REHAU</span> Сертифицированный партнёр</div>
+        <h1 id="hero-title">Пластиковые окна REHAU и двери от производителя <span class="hero-place">в Севастополе и Крыму</span></h1>
+        <p class="hero-desc">Больше тепла и тишины дома. Изготавливаем и устанавливаем окна, которые защищают от ветра и помогают экономить на отоплении.</p>
+        <div class="actions">
+          <button type="button" class="btn red" data-book>Записаться на бесплатный замер <i data-icon="arrow"></i></button>
+          <a class="btn outline" href="#calculator"><i data-icon="calculator"></i> Рассчитать стоимость</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/hero.webp" alt="Панорамное остекление гостиной с видом на крымское побережье" width="1500" height="1000" fetchpriority="high">
+        <figcaption><i data-icon="window"></i><span><b>Панорамное остекление</b><small>Для домов, квартир и террас</small></span></figcaption>
+      </figure>
+      <div class="advantages">
+        <div><i data-icon="percent"></i><span><b>Рассрочка 0%</b><small>Условия подскажет менеджер</small></span></div>
+        <div><i data-icon="shield"></i><span><b>Гарантия от завода</b><small>Собственное производство</small></span></div>
+        <div><i data-icon="ruler"></i><span><b>Бесплатный замер</b><small>Выезжаем по всему Крыму</small></span></div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section tinted">
+      <div class="wrap">
+        <div class="section-head">
+          <div><h2>Что ищете?</h2><p>Окна, двери и остекление для квартиры, дома и террасы.</p></div>
+          <button class="text-btn" type="button" data-category="6">Комплектующие и фурнитура <i data-icon="arrow"></i></button>
+        </div>
+        <div class="category-grid" id="categories"></div>
+      </div>
+    </section>
+
+    <section id="configurator" class="section wrap">
+      <div class="section-head"><div><h2>Окно, дверь, откосы: подбери своё!</h2><p>Примерьте конструкцию и отделку к цвету ваших стен.</p></div></div>
+      <div class="configuration">
+        <div class="scene" id="scene" data-shape="window" role="img" aria-label="Предпросмотр интерьера">
+          <div class="scene-floor"></div>
+          <div class="opening"><div class="pane"></div><div class="pane second"></div><div class="handle"></div></div>
+          <div class="scene-bench"></div>
+          <div class="scene-plant"><span></span><span></span><span></span><span></span></div>
+          <span class="scene-caption" id="scene-label"></span>
+        </div>
+        <div class="config-controls">
+          <label class="field">Тип конструкции<select id="shape"><option value="window">Двухстворчатое окно</option><option value="panorama">Панорамное остекление в пол</option><option value="entrance">Входная группа</option></select></label>
+          <fieldset><legend>Профиль и ламинация</legend><div class="swatches" id="profiles"></div><div class="swatch-name" id="profile-name"></div></fieldset>
+          <fieldset><legend>Цвет стен</legend><div class="swatches" id="walls"></div><div class="swatch-name" id="wall-name"></div></fieldset>
+          <button class="btn red" type="button" id="send-config">Отправить выбранный вариант менеджеру <i data-icon="arrow"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section tinted">
+      <div class="wrap">
+        <div class="section-head"><div><h2>Рассчитайте стоимость</h2><p>Укажите размеры и комплектацию, чтобы узнать ориентир по цене.</p></div></div>
+        <div class="calculator">
+          <form id="calc-form" class="calc-fields">
+            <fieldset><legend>Что нужно изготовить?</legend><div class="segments" id="calc-types">
+              <label><input type="radio" name="product" value="0" checked><span><i data-icon="window"></i> Окно</span></label>
+              <label><input type="radio" name="product" value="1"><span><i data-icon="door"></i> Дверь</span></label>
+              <label><input type="radio" name="product" value="2"><span><i data-icon="house"></i> Балкон</span></label>
+            </div></fieldset>
+            <div class="two-col">
+              <label class="field range-field"><span>Ширина <output id="width-value" for="width"></output></span><input type="range" min="60" max="240" step="5" value="140" id="width"><small class="range-scale" id="width-scale"></small></label>
+              <label class="field range-field"><span>Высота <output id="height-value" for="height"></output></span><input type="range" min="60" max="240" step="5" value="140" id="height"><small class="range-scale" id="height-scale"></small></label>
+            </div>
+            <div class="two-col">
+              <label class="field">Профиль<select id="calc-profile"><option>REHAU Blitz 60 мм</option><option>REHAU Grazio 70 мм</option><option>REHAU Intelio 80 мм</option></select></label>
+              <label class="field">Город<select class="cities" id="calc-city"></select></label>
+            </div>
+          </form>
+          <aside class="calc-result">
+            <i data-icon="calculator"></i>
+            <h3>Предварительная стоимость</h3>
+            <output id="estimate" for="width height calc-profile calc-city" aria-live="polite"></output>
+            <p>Ориентировочная цена по демонстрационным тарифам. Точную смету подготовим после замера.</p>
+            <button class="btn red" id="calc-book" type="button">Записаться на замер <i data-icon="arrow"></i></button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="section wrap">
+      <div class="section-head"><div><h2>Популярные модели</h2><p>Сравните профильные системы и варианты дверей.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Тип изделия">
+        <button type="button" id="tab-all" role="tab" aria-selected="true" aria-controls="model-grid" data-filter="all">Все модели</button>
+        <button type="button" id="tab-windows" role="tab" aria-selected="false" aria-controls="model-grid" tabindex="-1" data-filter="windows">Окна REHAU</button>
+        <button type="button" id="tab-doors" role="tab" aria-selected="false" aria-controls="model-grid" tabindex="-1" data-filter="doors">Двери</button>
+      </div>
+      <div id="model-grid" class="model-grid" role="tabpanel" aria-labelledby="tab-all" tabindex="0"></div>
+      <p class="note">Цены, скидки и наличие в карточках приведены для примера. Уточняйте условия у менеджера.</p>
+    </section>
+
+    <section id="deals" class="wrap deal-wrap">
+      <div class="deal">
+        <div><i data-icon="percent"></i><h2>Окна в рассрочку 0%</h2><p>Подберём комплектацию под ваш бюджет и расскажем об условиях рассрочки.</p></div>
+        <button class="btn white" type="button" data-request="Рассрочка 0%">Узнать условия <i data-icon="arrow"></i></button>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="section-head"><div><h2>От образца до монтажа</h2><p>Всё, что нужно для установки окон и дверей, у одной команды.</p></div></div>
+      <div class="service-grid">
+        <article><i data-icon="layers"></i><h3>Образец профиля на замер</h3><p>Инженер привезёт образцы профилей REHAU и палитру ламинации к вам домой.</p></article>
+        <article><i data-icon="calculator"></i><h3>Точный расчёт сметы</h3><p>Посчитаем окна, двери, подоконники, отливы и монтаж без скрытых доплат.</p></article>
+        <article><i data-icon="ruler"></i><h3>Бесплатный замер проёма</h3><p>Специалист выезжает по Севастополю и Крыму в удобное для вас время.</p></article>
+        <article><i data-icon="truck"></i><h3>Доставка и монтаж по ГОСТу</h3><p>Доставим спецтранспортом. Монтаж выполнит бригада с опытом от 7 лет.</p></article>
+      </div>
+    </section>
+
+    <section id="works" class="section tinted">
+      <div class="wrap">
+        <div class="section-head"><div><h2>Наши работы в Крыму</h2><p>Примеры проектов с иллюстрациями, типовыми профилями и ориентировочными сроками.</p></div></div>
+        <div class="category-grid" id="work-grid"></div>
+        <p class="note">Фотографии и сроки в этом разделе иллюстрируют возможные решения.</p>
+      </div>
+    </section>
+
+    <section id="reviews" class="section wrap">
+      <div class="section-head"><div><h2>Отзывы клиентов</h2><p>Остекление домов и балконов глазами заказчиков.</p></div><div class="rating"><span aria-hidden="true">★</span> <b>4,9</b><small>по данным компании</small></div></div>
+      <div class="review-grid">
+        <article><a class="source" href="https://yandex.com/maps/org/okna_i_dveri/244445304337/reviews/" target="_blank" rel="noopener">Яндекс Карты ↗</a><h3>«Остеклением доволен»</h3><p>Владимир заказал остекление двух домов по рекомендации знакомых. Отметил, что при оформлении учли его пожелания.</p><footer>Владимир Б. <time datetime="2025-04-01">1 апреля 2025</time></footer></article>
+        <article><a class="source" href="https://yandex.com/maps/org/okna_i_dveri/244445304337/reviews/" target="_blank" rel="noopener">Яндекс Карты ↗</a><h3>«Всё сделали быстро»</h3><p>Клиентка поблагодарила команду за остекление балкона. Работы закончили в оговорённое время.</p><footer>Олечка Олечка <time datetime="2024-08-22">22 августа 2024</time></footer></article>
+        <article class="vk-review"><div class="source"><i data-icon="vk"></i> ВКонтакте</div><h3>Наша группа ВКонтакте</h3><p>Посмотрите публикации компании или задайте вопрос об остеклении.</p><a class="text-btn" href="https://vk.ru/okna.reh.crimea" target="_blank" rel="noopener">Открыть группу <i data-icon="arrow"></i></a></article>
+      </div>
+    </section>
+
+    <section id="contacts" class="section tinted">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Приезжайте в офис продаж</h2>
+          <p>Посмотрите образцы профилей REHAU и палитру ламинации.</p>
+          <address>
+            <div><i data-icon="pin"></i><span><b>Севастополь, ул. Шабалина, 10А, оф. 7</b><br>Шабалинские склады</span></div>
+            <div><i data-icon="clock"></i><span>Пн–Пт 10:00–17:00</span></div>
+            <div><i data-icon="phone"></i><a href="tel:+79787889450">+7 (978) 788-94-50</a></div>
+          </address>
+          <div class="actions">
+            <a class="btn red" href="https://yandex.com/maps/org/okna_i_dveri/244445304337/" target="_blank" rel="noopener">Построить маршрут <i data-icon="arrow"></i></a>
+            <a class="btn outline" href="https://vk.ru/okna.reh.crimea" target="_blank" rel="noopener"><i data-icon="vk"></i> ВКонтакте</a>
+          </div>
+        </div>
+        <div class="map"><iframe title="Офис на карте Севастополя" loading="lazy" src="https://yandex.ru/map-widget/v1/?oid=244445304337&amp;ol=biz&amp;z=16" allowfullscreen></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="40" height="40" alt=""><span><b>PRO<span>.</span>ОкнаСевКрым</b><small>Оконные решения для Крыма</small></span></a>
+      <nav aria-label="Навигация в подвале"><a href="#catalog">Каталог</a><a href="#calculator">Калькулятор</a><a href="#works">Наши работы</a><a href="#contacts">Контакты</a></nav>
+      <a class="header-phone" href="tel:+79787889450">+7 (978) 788-94-50</a>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> PRO.ОкнаСевКрым</span><span>Севастополь и весь Крым</span></div>
+  </footer>
+
+  <div class="chat" id="chat">
+    <section class="chat-panel" id="chat-panel" hidden aria-labelledby="chat-title">
+      <div><h2 id="chat-title">Онлайн-консультант</h2><p>Выберите удобный способ связи с менеджером.</p></div>
+      <a href="https://vk.ru/okna.reh.crimea" target="_blank" rel="noopener"><i data-icon="vk"></i> ВКонтакте <i data-icon="arrow"></i></a>
+      <a href="https://t.me/+79787889450" target="_blank" rel="noopener"><i data-icon="send"></i> Telegram <i data-icon="arrow"></i></a>
+      <a href="https://wa.me/79787889450" target="_blank" rel="noopener"><i data-icon="whatsapp"></i> WhatsApp <i data-icon="arrow"></i></a>
+      <a href="tel:+79787889450"><i data-icon="phone"></i> Позвонить <i data-icon="arrow"></i></a>
+    </section>
+    <button class="chat-toggle" type="button" aria-label="Открыть онлайн-консультант" aria-controls="chat-panel" aria-expanded="false"><i data-icon="chat"></i></button>
+  </div>
+
+  <dialog id="detail-dialog" aria-labelledby="detail-title">
+    <button class="icon-button dialog-close" type="button" data-close aria-label="Закрыть"><i data-icon="x"></i></button>
+    <div id="detail-content"></div>
+  </dialog>
+  <dialog id="lead-dialog" aria-labelledby="lead-title">
+    <button class="icon-button dialog-close" type="button" data-close aria-label="Закрыть"><i data-icon="x"></i></button>
+    <h2 id="lead-title"></h2>
+    <p id="lead-desc"></p>
+    <form id="lead-form">
+      <div class="lead-context" id="lead-context" hidden></div>
+      <div id="booking-fields">
+        <label class="field">Город<select name="city" class="cities"></select></label>
+        <div class="two-col">
+          <label class="field">Желаемая дата<input type="date" name="date" required></label>
+          <label class="field">Время<select name="time" required><option value="">Выберите интервал</option><option>09:00–12:00</option><option>12:00–15:00</option><option>15:00–18:00</option></select></label>
+        </div>
+      </div>
+      <label class="field">Ваш телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required></label>
+      <label class="field">Удобный способ связи<select name="channel" required><option value="phone">Звонок</option><option value="vk">ВКонтакте</option><option value="telegram">Telegram</option><option value="whatsapp">WhatsApp</option></select></label>
+      <button class="btn red" type="submit">Подготовить заявку <i data-icon="arrow"></i></button>
+    </form>
+    <div id="lead-result" hidden>
+      <label class="field">Текст заявки<textarea readonly id="request-text" rows="5"></textarea></label>
+      <div class="actions"><a class="btn red" id="send-request" target="_blank" rel="noopener"></a><button type="button" class="btn outline" id="copy-request">Скопировать текст</button></div>
+      <p class="note" id="copy-status" role="status"></p>
+      <button type="button" class="text-btn" id="edit-request">Изменить данные</button>
+    </div>
+  </dialog>
+</body>
+</html>
+
